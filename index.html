@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini WebGIS Rayya</title>
+    <meta charset="utf-8" />
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        #map {
+            height: 500px;
+            margin-top: 10px;
+        }
+
+        #coords {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        button {
+            margin-right: 5px;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Mini WebGIS Rayya</h2>
+
+<button onclick="addMarker()">Add Marker</button>
+<button onclick="clearMarkers()">Clear All Markers</button>
+<button onclick="toggleLayer()">Toggle Layer</button>
+
+<div id="map"></div>
+
+<div id="coords">Klik peta untuk melihat koordinat</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
